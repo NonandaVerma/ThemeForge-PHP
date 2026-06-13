@@ -1,0 +1,11 @@
+  </main>
+  <!-- ======== MAIN CONTENT END ======== -->
+
+</div><!-- .tf-wrapper -->
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- ThemeForge JS -->
+<script src="<?= $assets_path ?? '../' ?>assets/js/script.js"></script>
+</body>
+</html>
